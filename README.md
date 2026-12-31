@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Abdul Majid Ahmad👋
 
-<!--
-**skm657819-dev/skm657819-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Pursuing M.Sc. (Computer Science) at MGM College, Nanded.
+I enjoy building websites.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- HTML, CSS, JavaScript
+- Python (OOP, data structures)
+- Networking (CCNA)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently learning
+- Data analytics
+
+## 🔭 Working on
+- A web development project with frontend and backend
